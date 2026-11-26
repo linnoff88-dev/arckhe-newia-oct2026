@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const ROOT = new URL('../', import.meta.url).pathname;
 const DATA = JSON.parse(readFileSync(ROOT + 'data/modelos.json', 'utf8'));
 const ESTADO = '2026-09-15';
-const REPO = 'https://github.com/inematds/newia-oct2026';
+const REPO = 'https://github.com/linnoff88-dev/newia-oct2026';
 
 // Ordem do anúncio original
 const ORDEM = [
@@ -211,8 +211,8 @@ const html = `<!DOCTYPE html>
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -304,9 +304,9 @@ const html = `<!DOCTYPE html>
   <a class="brand" href="#top"><span class="emoji">🔮</span> 12 Novas IAs</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#como-ler">Como ler</a>
@@ -414,8 +414,8 @@ const html = `<!DOCTYPE html>
   <div class="wrap">
     <div class="pill">12 dossiês em markdown</div><div class="pill">data/modelos.json</div><div class="pill">gráficos SVG inline</div><div class="pill">GitHub Pages</div>
     <p style="margin-top:18px">12 Novas IAs — Outubro 2026 · estado em ${fmtData(ESTADO)} · rumores não verificados independentemente ·
-      <a href="${REPO}">inematds/newia-oct2026</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="${REPO}">linnoff88-dev/newia-oct2026</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

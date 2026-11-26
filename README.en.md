@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![12 New AIs — October 2026](guia/assets/banner.jpg)](https://inematds.github.io/newia-oct2026/guia/en/)
+[![12 New AIs — October 2026](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 Research dossier on the **12 AIs rumored to be announced for October 2026** — GPT Bel, GPT-6 Sol,
 Claude Fable 5.2, Claude Opus 5.1, Grok 4.7, DeepSeek V4.1 Pro, GLM-5.5, Kimi K3.1, Qwen 4.0, Gemini 4.0,
@@ -14,7 +14,7 @@ Research status: **2026-09-15**. Rumor and fact are kept separate: every number 
 
 ## 📖 Project page
 
-Landing page + full dossier, with charts: **https://inematds.github.io/newia-oct2026/guia/en/**
+Landing page + full dossier, with charts: **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
 ## Structure
 
@@ -25,7 +25,7 @@ Landing page + full dossier, with charts: **https://inematds.github.io/newia-oct
 | `guia/index.html` | Single, self-contained page with SVG charts (generated). |
 | `scripts/extrai-dados.mjs` | Reads the JSON blocks from the Markdown files and writes `data/modelos.json`. |
 | `scripts/gera-pagina.mjs` | Renders `guia/index.html` from the Markdown files + JSON. |
-| `capa/capa.png` | Official INEMA cover (catalog). |
+| `capa/capa.png` | Official ARCKHÉ cover (catalog). |
 
 ## Update when October arrives
 
@@ -56,4 +56,4 @@ git add -A && git commit -m "dossiê: <modelo> atualizado" && git push
 
 ---
 
-Community project by **[INEMA.CLUB](https://inema.club)** · rumors not independently verified.
+Community project by **[ARCKHÉ AI](https://ARCKHÉ AI)** · rumors not independently verified.

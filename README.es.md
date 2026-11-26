@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![12 nuevas IA — Octubre de 2026](guia/assets/banner.jpg)](https://inematds.github.io/newia-oct2026/guia/es/)
+[![12 nuevas IA — Octubre de 2026](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 Dossier de investigación sobre las **12 IA anunciadas (como rumor) para octubre de 2026** — GPT Bel, GPT-6 Sol,
 Claude Fable 5.2, Claude Opus 5.1, Grok 4.7, DeepSeek V4.1 Pro, GLM-5.5, Kimi K3.1, Qwen 4.0, Gemini 4.0,
@@ -13,7 +13,7 @@ Estado de la investigación: **2026-09-15**. Los rumores y los hechos se mantien
 
 ## 📖 Página del proyecto
 
-Landing + dossier completo, con gráficos: **https://inematds.github.io/newia-oct2026/guia/es/**
+Landing + dossier completo, con gráficos: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 ## Estructura
 
@@ -24,7 +24,7 @@ Landing + dossier completo, con gráficos: **https://inematds.github.io/newia-oc
 | `guia/index.html` | Página única, autocontenida, con gráficos SVG (generada). |
 | `scripts/extrai-dados.mjs` | Lee los bloques JSON de los markdown y escribe `data/modelos.json`. |
 | `scripts/gera-pagina.mjs` | Genera `guia/index.html` a partir de los markdown + JSON. |
-| `capa/capa.png` | Portada oficial de INEMA (catálogo). |
+| `capa/capa.png` | Portada oficial de ARCKHÉ (catálogo). |
 
 ## Actualizar cuando llegue octubre
 
@@ -55,4 +55,4 @@ git add -A && git commit -m "dossiê: <modelo> atualizado" && git push
 
 ---
 
-Proyecto de la comunidad **[INEMA.CLUB](https://inema.club)** · rumores no verificados de forma independiente.
+Proyecto de la comunidad **[ARCKHÉ AI](https://ARCKHÉ AI)** · rumores no verificados de forma independiente.
