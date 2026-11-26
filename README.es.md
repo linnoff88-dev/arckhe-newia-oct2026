@@ -9,7 +9,7 @@ Claude Fable 5.2, Claude Opus 5.1, Grok 4.7, DeepSeek V4.1 Pro, GLM-5.5, Kimi K3
 Muse Spark 1.4 y Xiaomi MiMo-V3 — cada una comparada con la **versión actual verificada** de su linaje
 (precio, contexto, benchmarks, línea de tiempo), con fuentes, gráficos y una lectura de utilidad práctica.
 
-Estado de la investigación: **2026-09-15**. Los rumores y los hechos se mantienen separados: cada cifra tiene una URL de fuente; sin URL, queda como `não verificado`.
+Estado de la investigación: **2026-09-15**. Los rumores y los hechos se mantienen separados: cada cifra tiene una URL de fuente; sin URL, queda como `nêo verificado`.
 
 ## 📖 Página del proyecto
 

@@ -1,4 +1,4 @@
-﻿# 12 Novas IAs â€” Outubro 2026
+ï»¿# 12 Novas IAs ê¢â¬â Outubro 2026
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,46 +6,46 @@
 </div>
 
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![12 Novas IAs â€” Outubro 2026](guia/assets/banner.jpg)](https://inematds.github.io/newia-oct2026/guia/)
+[![12 Novas IAs ê¢â¬â Outubro 2026](guia/assets/banner.jpg)](https://inematds.github.io/newia-oct2026/guia/)
 
-DossiÃª de pesquisa sobre as **12 IAs anunciadas (como rumor) para outubro de 2026** â€” GPT Bel, GPT-6 Sol,
+DossiêÂª de pesquisa sobre as **12 IAs anunciadas (como rumor) para outubro de 2026** ê¢â¬â GPT Bel, GPT-6 Sol,
 Claude Fable 5.2, Claude Opus 5.1, Grok 4.7, DeepSeek V4.1 Pro, GLM-5.5, Kimi K3.1, Qwen 4.0, Gemini 4.0,
-Muse Spark 1.4 e Xiaomi MiMo-V3 â€” cada um comparado com a **versÃ£o atual verificada** da sua linhagem
-(preÃ§o, contexto, benchmarks, linha do tempo), com fontes, grÃ¡ficos e leitura de utilidade prÃ¡tica.
+Muse Spark 1.4 e Xiaomi MiMo-V3 ê¢â¬â cada um comparado com a **versêÂ£o atual verificada** da sua linhagem
+(preêÂ§o, contexto, benchmarks, linha do tempo), com fontes, grêÂ¡ficos e leitura de utilidade prêÂ¡tica.
 
-Estado da pesquisa: **2026-09-15**. Rumor e fato ficam separados: todo nÃºmero tem URL-fonte; sem URL vira
-`nÃ£o verificado`.
+Estado da pesquisa: **2026-09-15**. Rumor e fato ficam separados: todo nêÂºmero tem URL-fonte; sem URL vira
+`nêÂ£o verificado`.
 
-## ðŸ“– PÃ¡gina do projeto
+## ê°Å¸ââ PêÂ¡gina do projeto
 
-Landing + dossiÃª completo, com grÃ¡ficos: **https://inematds.github.io/newia-oct2026/guia/**
+Landing + dossiêÂª completo, com grêÂ¡ficos: **https://inematds.github.io/newia-oct2026/guia/**
 
 ## Estrutura
 
-| Caminho | O que Ã© |
+| Caminho | O que êÂ© |
 |---|---|
-| `modelos/<slug>.md` | Um dossiÃª por modelo (linhagem, versÃ£o atual verificada, linha do tempo, rumor, o que muda, utilidade, fontes, JSON estruturado). |
-| `data/modelos.json` | Dados estruturados extraÃ­dos dos 12 dossiÃªs (gerado). |
-| `guia/index.html` | PÃ¡gina Ãºnica, self-contained, com grÃ¡ficos SVG (gerada). |
-| `scripts/extrai-dados.mjs` | LÃª os blocos JSON dos markdowns e grava `data/modelos.json`. |
+| `modelos/<slug>.md` | Um dossiêÂª por modelo (linhagem, versêÂ£o atual verificada, linha do tempo, rumor, o que muda, utilidade, fontes, JSON estruturado). |
+| `data/modelos.json` | Dados estruturados extraêÂ­dos dos 12 dossiêÂªs (gerado). |
+| `guia/index.html` | PêÂ¡gina êÂºnica, self-contained, com grêÂ¡ficos SVG (gerada). |
+| `scripts/extrai-dados.mjs` | LêÂª os blocos JSON dos markdowns e grava `data/modelos.json`. |
 | `scripts/gera-pagina.mjs` | Renderiza `guia/index.html` a partir dos markdowns + JSON. |
-| `capa/capa.png` | Capa oficial INEMA (catÃ¡logo). |
+| `capa/capa.png` | Capa oficial INEMA (catêÂ¡logo). |
 
 ## Atualizar quando outubro chegar
 
-1. Edite o dossiÃª do modelo em `modelos/<slug>.md` (texto e o bloco JSON no fim â€” mude `status` para `anunciado` ou `lancado`).
+1. Edite o dossiêÂª do modelo em `modelos/<slug>.md` (texto e o bloco JSON no fim ê¢â¬â mude `status` para `anunciado` ou `lancado`).
 2. Regenere e publique:
 
 ```bash
 node scripts/extrai-dados.mjs && node scripts/gera-pagina.mjs
-git add -A && git commit -m "dossiÃª: <modelo> atualizado" && git push
+git add -A && git commit -m "dossiêÂª: <modelo> atualizado" && git push
 ```
 
-## Os 12 dossiÃªs
+## Os 12 dossiêÂªs
 
-| Rumor | DossiÃª |
+| Rumor | DossiêÂª |
 |---|---|
 | GPT Bel | [modelos/gpt-bel.md](modelos/gpt-bel.md) |
 | GPT-6 Sol | [modelos/gpt-6-sol.md](modelos/gpt-6-sol.md) |
@@ -62,7 +62,7 @@ git add -A && git commit -m "dossiÃª: <modelo> atualizado" && git push
 
 ---
 
-Projeto da comunidade **[INEMA.CLUB](https://inema.club)** Â· rumores nÃ£o verificados independentemente.
+Projeto da comunidade **[INEMA.CLUB](https://inema.club)** êÂ· rumores nêÂ£o verificados independentemente.
 
 ---
 
