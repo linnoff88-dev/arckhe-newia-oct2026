@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![12 New AIs — October 2026](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![12 New AIs — October 2026](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-newia-oct2026/guia/en/)
 
 Research dossier on the **12 AIs rumored to be announced for October 2026** — GPT Bel, GPT-6 Sol,
 Claude Fable 5.2, Claude Opus 5.1, Grok 4.7, DeepSeek V4.1 Pro, GLM-5.5, Kimi K3.1, Qwen 4.0, Gemini 4.0,
@@ -14,7 +14,7 @@ Research status: **2026-09-15**. Rumor and fact are kept separate: every number 
 
 ## 📖 Project page
 
-Landing page + full dossier, with charts: **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Landing page + full dossier, with charts: **https://linnoff88-dev.github.io/arckhe-newia-oct2026/guia/en/**
 
 ## Structure
 

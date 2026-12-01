@@ -1,51 +1,45 @@
-ï»¿# 12 Novas IAs ê¢â¬â Outubro 2026
+# 12 Novas IAs — Outubro 2026
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
+[![12 Novas IAs — Outubro 2026](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-newia-oct2026/guia/)
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
-
-[![12 Novas IAs ê¢â¬â Outubro 2026](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
-
-DossiêÂª de pesquisa sobre as **12 IAs anunciadas (como rumor) para outubro de 2026** ê¢â¬â GPT Bel, GPT-6 Sol,
+Dossiê de pesquisa sobre as **12 IAs anunciadas (como rumor) para outubro de 2026** — GPT Bel, GPT-6 Sol,
 Claude Fable 5.2, Claude Opus 5.1, Grok 4.7, DeepSeek V4.1 Pro, GLM-5.5, Kimi K3.1, Qwen 4.0, Gemini 4.0,
-Muse Spark 1.4 e Xiaomi MiMo-V3 ê¢â¬â cada um comparado com a **versêÂ£o atual verificada** da sua linhagem
-(preêÂ§o, contexto, benchmarks, linha do tempo), com fontes, grêÂ¡ficos e leitura de utilidade prêÂ¡tica.
+Muse Spark 1.4 e Xiaomi MiMo-V3 — cada um comparado com a **versão atual verificada** da sua linhagem
+(preço, contexto, benchmarks, linha do tempo), com fontes, gráficos e leitura de utilidade prática.
 
-Estado da pesquisa: **2026-09-15**. Rumor e fato ficam separados: todo nêÂºmero tem URL-fonte; sem URL vira
-`nêÂ£o verificado`.
+Estado da pesquisa: **2026-09-15**. Rumor e fato ficam separados: todo número tem URL-fonte; sem URL vira
+`não verificado`.
 
-## ê°Å¸ââ PêÂ¡gina do projeto
+## 📖 Página do projeto
 
-Landing + dossiêÂª completo, com grêÂ¡ficos: **https://linnoff88-dev.github.io/arckhe-/guia/**
+Landing + dossiê completo, com gráficos: **https://linnoff88-dev.github.io/arckhe-newia-oct2026/guia/**
 
 ## Estrutura
 
-| Caminho | O que êÂ© |
+| Caminho | O que é |
 |---|---|
-| `modelos/<slug>.md` | Um dossiêÂª por modelo (linhagem, versêÂ£o atual verificada, linha do tempo, rumor, o que muda, utilidade, fontes, JSON estruturado). |
-| `data/modelos.json` | Dados estruturados extraêÂ­dos dos 12 dossiêÂªs (gerado). |
-| `guia/index.html` | PêÂ¡gina êÂºnica, self-contained, com grêÂ¡ficos SVG (gerada). |
-| `scripts/extrai-dados.mjs` | LêÂª os blocos JSON dos markdowns e grava `data/modelos.json`. |
+| `modelos/<slug>.md` | Um dossiê por modelo (linhagem, versão atual verificada, linha do tempo, rumor, o que muda, utilidade, fontes, JSON estruturado). |
+| `data/modelos.json` | Dados estruturados extraídos dos 12 dossiês (gerado). |
+| `guia/index.html` | Página única, self-contained, com gráficos SVG (gerada). |
+| `scripts/extrai-dados.mjs` | Lê os blocos JSON dos markdowns e grava `data/modelos.json`. |
 | `scripts/gera-pagina.mjs` | Renderiza `guia/index.html` a partir dos markdowns + JSON. |
-| `capa/capa.png` | Capa oficial ARCKHÉ (catêÂ¡logo). |
+| `capa/capa.png` | Capa oficial ARCKHÉ AI (catálogo). |
 
 ## Atualizar quando outubro chegar
 
-1. Edite o dossiêÂª do modelo em `modelos/<slug>.md` (texto e o bloco JSON no fim ê¢â¬â mude `status` para `anunciado` ou `lancado`).
+1. Edite o dossiê do modelo em `modelos/<slug>.md` (texto e o bloco JSON no fim — mude `status` para `anunciado` ou `lancado`).
 2. Regenere e publique:
 
 ```bash
 node scripts/extrai-dados.mjs && node scripts/gera-pagina.mjs
-git add -A && git commit -m "dossiêÂª: <modelo> atualizado" && git push
+git add -A && git commit -m "dossiê: <modelo> atualizado" && git push
 ```
 
-## Os 12 dossiêÂªs
+## Os 12 dossiês
 
-| Rumor | DossiêÂª |
+| Rumor | Dossiê |
 |---|---|
 | GPT Bel | [modelos/gpt-bel.md](modelos/gpt-bel.md) |
 | GPT-6 Sol | [modelos/gpt-6-sol.md](modelos/gpt-6-sol.md) |
@@ -62,11 +56,4 @@ git add -A && git commit -m "dossiêÂª: <modelo> atualizado" && git push
 
 ---
 
-Projeto da comunidade **[ARCKHÉ AI](https://ARCKHÉ AI)** êÂ· rumores nêÂ£o verificados independentemente.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Projeto da comunidade **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-newia-oct2026)** · rumores não verificados independentemente.
