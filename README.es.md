@@ -55,4 +55,4 @@ git add -A && git commit -m "dossiê: <modelo> atualizado" && git push
 
 ---
 
-Proyecto de la comunidad **[ARCKHÉ AI](https://ARCKHÉ AI)** · rumores no verificados de forma independiente.
+Proyecto de la comunidad **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)** · rumores no verificados de forma independiente.
